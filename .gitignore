@@ -1,0 +1,8 @@
+*.db
+*.zip
+__pycache___/
+.venv/
+venv/
+.env
+library
+library.db
