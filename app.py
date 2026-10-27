@@ -21,7 +21,9 @@ def init_db():
         
 PAGE = """<!doctype html>
 <html>
-<head><title>Library Management System</title></head>
+<head><title>Library Management System</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
 <body>
 <h1>Library Management System</h1>
 <h2>Add a Book</h2>
